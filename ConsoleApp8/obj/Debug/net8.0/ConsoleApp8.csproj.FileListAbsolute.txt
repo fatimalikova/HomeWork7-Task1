@@ -1,0 +1,14 @@
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.exe
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.deps.json
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.runtimeconfig.json
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.dll
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.pdb
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.AssemblyInfoInputs.cache
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.AssemblyInfo.cs
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.csproj.CoreCompileInputs.cache
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.dll
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\refint\ConsoleApp8.dll
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.pdb
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.genruntimeconfig.cache
+C:\Users\fmeli\OneDrive\Desktop\ConsoleApp8\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ref\ConsoleApp8.dll
